@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vaishnavi & Kedar | Wedding</title>
+
+    <meta name="description"
+        content="Join Vaishnavi and Kedar as they begin their forever journey on 28 December 2026.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="loader-content">
+
+        <img
+            src="assets/couple-cutout.png"
+            alt="Vaishnavi and Kedar"
+            class="preloader-couple"
+        >
+
+        <span>V&K</span>
+
+        <p>A BEAUTIFUL BEGINNING</p>
+
+    </div>
+</div>
+
+    <!-- 3D BACKGROUND -->
+    <canvas id="weddingCanvas"></canvas>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+
+        <a href="#" class="logo">
+            V <span>&</span> K
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#events">Events</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#venue">Venue</a>
+        </nav>
+
+        <a href="#rsvp" class="nav-button">
+            RSVP
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    TOGETHER WITH THEIR FAMILIES
+                </p>
+
+                <h1>
+                    Vaishnavi
+                    <span class="ampersand">&</span>
+                    Kedar
+                </h1>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-description">
+                    Two Hearts. One Beautiful Journey.
+                </p>
+
+                <p class="wedding-date">
+                    28 DECEMBER 2026
+                </p>
+
+                <a href="#story" class="discover-button">
+                    DISCOVER OUR STORY
+                    <span>↓</span>
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-line"></span>
+            </div>
+
+        </section>
+
+        
+<!-- OUR STORY SECTION -->
+
+<section class="story-section" id="story">
+
+    <div class="story-heading reveal">
+
+        <span class="section-label">A LITTLE ABOUT US</span>
+
+        <h2>
+            Every Love Story<br>
+            <i>is Beautiful</i>
+        </h2>
+
+        <p>
+            But ours is our favourite.
+        </p>
+
+    </div>
+
+    <div class="story-container">
+
+        <div class="story-image reveal">
+
+            <img
+                src="assets/couple.jpeg"
+                alt="Vaishnavi and Kedar"
+                loading="lazy"
+            >
+
+            <div class="image-caption">
+                <span>V</span> & <span>K</span>
+            </div>
+
+        </div>
+
+        <div class="story-content reveal">
+
+            <span class="story-number">01 / OUR JOURNEY</span>
+
+            <h3>
+                Two Souls,<br>
+                One Beautiful Destiny.
+            </h3>
+
+            <p>
+                Some stories are written in the stars.
+                Ours began with a beautiful connection,
+                grew with countless memories and blossomed
+                into a love we will cherish forever.
+            </p>
+
+            <p>
+                With every smile, every conversation and
+                every little moment, we discovered that
+                home is not a place, but a person.
+            </p>
+
+            <div class="story-signature">
+                With Love,
+                <strong>Vaishnavi & Kedar</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="story-bottom reveal">
+        <span>ONE LOVE</span>
+        <span class="story-star">✧</span>
+        <span>INFINITE MEMORIES</span>
+        <span class="story-star">✧</span>
+        <span>FOREVER TOGETHER</span>
+    </div>
+
+</section>
+
+
+<!-- WEDDING COUNTDOWN -->
+
+<section class="countdown-section" id="countdown">
+
+    <div class="countdown-content reveal">
+
+        <span class="section-label">THE BIG DAY IS COMING</span>
+
+        <h2>Counting Every Moment</h2>
+
+        <p>Until our forever begins...</p>
+
+        <div class="countdown-timer">
+
+            <div class="time-box">
+                <span id="days">000</span>
+                <small>DAYS</small>
+            </div>
+
+            <div class="time-separator">:</div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>HOURS</small>
+            </div>
+
+            <div class="time-separator">:</div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>MINUTES</small>
+            </div>
+
+            <div class="time-separator">:</div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>SECONDS</small>
+            </div>
+
+        </div>
+
+        <div class="countdown-decoration">✧</div>
+
+        <h3>28 . 12 . 2026</h3>
+
+        <p class="countdown-footer">
+            A day to remember. A lifetime to cherish.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- WEDDING EVENTS -->
+
+<section class="events-section" id="events">
+
+    <div class="events-heading reveal">
+
+        <span class="section-label">SAVE THE DATE</span>
+
+        <h2>Wedding <i>Celebrations</i></h2>
+
+        <p>Four beautiful celebrations, one unforgettable journey.</p>
+
+    </div>
+
+    <div class="events-grid">
+
+        <!-- HALDI -->
+
+        <article class="event-card reveal">
+
+            <div class="event-image">
+                <img src="assets/haldi.jpeg"
+                     alt="Haldi Ceremony"
+                     loading="lazy">
+                <span class="event-number">01</span>
+            </div>
+
+            <div class="event-info">
+                <span class="event-category">THE YELLOW CELEBRATION</span>
+                <h3>Haldi Ceremony</h3>
+                <p>26 December 2026</p>
+                <span class="event-time">10:00 AM ONWARDS</span>
+            </div>
+
+        </article>
+
+        <!-- MEHENDI -->
+
+        <article class="event-card reveal">
+
+            <div class="event-image">
+                <img src="assets/mehendi.jpeg"
+                     alt="Mehendi Ceremony"
+                     loading="lazy">
+                <span class="event-number">02</span>
+            </div>
+
+            <div class="event-info">
+                <span class="event-category">COLOURS OF LOVE</span>
+                <h3>Mehendi Ceremony</h3>
+                <p>26 December 2026</p>
+                <span class="event-time">05:00 PM ONWARDS</span>
+            </div>
+
+        </article>
+
+        <!-- SANGEET -->
+
+        <article class="event-card reveal">
+
+            <div class="event-image">
+                <img src="assets/sangeet.jpeg"
+                     alt="Sangeet Night"
+                     loading="lazy">
+                <span class="event-number">03</span>
+            </div>
+
+            <div class="event-info">
+                <span class="event-category">AN EVENING OF MUSIC</span>
+                <h3>Sangeet Night</h3>
+                <p>27 December 2026</p>
+                <span class="event-time">07:00 PM ONWARDS</span>
+            </div>
+
+        </article>
+
+        <!-- WEDDING -->
+
+        <article class="event-card reveal">
+
+            <div class="event-image">
+                <img src="assets/wedding.jpeg"
+                     alt="Wedding Ceremony"
+                     loading="lazy">
+                <span class="event-number">04</span>
+            </div>
+
+            <div class="event-info">
+                <span class="event-category">THE FOREVER BEGINNING</span>
+                <h3>Wedding Ceremony</h3>
+                <p>28 December 2026</p>
+                <span class="event-time">11:19 AM ONWARDS</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- WEDDING GALLERY -->
+
+<section class="gallery-section" id="gallery">
+
+    <div class="gallery-heading reveal">
+        <span class="section-label">OUR BEAUTIFUL MEMORIES</span>
+        <h2>Moments of <i>Forever</i></h2>
+        <p>A collection of moments we will treasure forever.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item gallery-large reveal">
+            <img src="assets/gallery-1.jpeg"
+                 alt="Vaishnavi and Kedar memory"
+                 loading="lazy">
+        </div>
+
+        <div class="gallery-item reveal">
+            <img src="assets/gallery-2.jpeg"
+                 alt="Beautiful wedding memory"
+                 loading="lazy">
+        </div>
+
+        <div class="gallery-item reveal">
+            <img src="assets/gallery-3.jpeg"
+                 alt="Romantic couple photograph"
+                 loading="lazy">
+        </div>
+
+        <div class="gallery-item reveal">
+            <img src="assets/gallery-4.jpeg"
+                 alt="Wedding celebration"
+                 loading="lazy">
+        </div>
+
+        <div class="gallery-item gallery-tall reveal">
+            <img src="assets/gallery-5.jpeg"
+                 alt="Wedding portrait"
+                 loading="lazy">
+        </div>
+
+        <div class="gallery-item reveal">
+            <img src="assets/gallery-6.jpeg"
+                 alt="Couple special moment"
+                 loading="lazy">
+        </div>
+
+    </div>
+
+    <p class="gallery-footer">
+        EVERY PICTURE TELLS A STORY <span>✧</span>
+    </p>
+
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+
+    <button class="lightbox-close" id="lightboxClose"
+        aria-label="Close image preview">&times;</button>
+
+    <button class="lightbox-prev" id="lightboxPrev"
+        aria-label="Previous image">&#10094;</button>
+
+    <img src="" alt="Wedding gallery preview" id="lightboxImage">
+
+    <button class="lightbox-next" id="lightboxNext"
+        aria-label="Next image">&#10095;</button>
+
+</div>
+
+<!-- WEDDING VENUE SECTION -->
+<section class="venue-section" id="venue">
+
+    <div class="section-heading reveal">
+        <span class="section-subtitle">THE CELEBRATION</span>
+        <h2>Wedding <span>Venue</span></h2>
+        <p>We can't wait to celebrate our special day with you.</p>
+    </div>
+
+    <div class="venue-container">
+
+        <div class="venue-image reveal">
+            <img
+                src="assets/venue.jpeg"
+                alt="Wedding Venue"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="venue-content reveal">
+
+            <span class="venue-label">SAVE THE LOCATION</span>
+
+            <h3>Join Us For Our<br>Beautiful Beginning</h3>
+
+            <div class="venue-detail">
+                <span class="venue-icon">⌖</span>
+                <div>
+                    <h4>Wedding Venue</h4>
+                    <p>Krushi Vaibhav Lawn</p>
+                </div>
+            </div>
+
+            <div class="venue-detail">
+                <span class="venue-icon">♡</span>
+                <div>
+                    <h4>Wedding Date</h4>
+                    <p>28 December 2026</p>
+                </div>
+            </div>
+
+            <div class="venue-detail">
+                <span class="venue-icon">⌚</span>
+                <div>
+                    <h4>Wedding Time</h4>
+                    <p>11:19 AM</p>
+                </div>
+            </div>
+
+            <a
+                href="https://maps.app.goo.gl/CJr51gtirBCuEwcz6"
+                class="map-button"
+            >
+                GET DIRECTIONS ↗
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- RSVP SECTION -->
+<section class="rsvp-section" id="rsvp">
+
+    <div class="rsvp-heading reveal">
+        <span>BE A PART OF OUR HAPPINESS</span>
+        <h2>Kindly <i>RSVP</i></h2>
+        <p>Your presence will make our celebration even more special.</p>
+    </div>
+
+    <form class="rsvp-form reveal" id="rsvpForm">
+
+        <div class="form-group">
+            <label for="guestName">Your Full Name</label>
+            <input
+                type="text"
+                id="guestName"
+                placeholder="Enter your name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="guestEmail">Email Address</label>
+            <input
+                type="email"
+                id="guestEmail"
+                placeholder="Enter your email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="attendance">Will you attend?</label>
+            <select id="attendance" required>
+                <option value="">Select your response</option>
+                <option value="Yes, I will attend">Joyfully Accept</option>
+                <option value="Sorry, I cannot attend">Regretfully Decline</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="guestCount">Number of Guests</label>
+            <select id="guestCount" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="guestMessage">Your Wishes for Us</label>
+            <textarea
+                id="guestMessage"
+                rows="4"
+                placeholder="Write your beautiful wishes..."
+            ></textarea>
+        </div>
+
+        <button type="submit" class="rsvp-submit">
+            SEND RESPONSE ♡
+        </button>
+
+        <p id="rsvpMessage" class="rsvp-message"></p>
+
+    </form>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script type="module" src="three-animation.js"></script>
+
+    <!-- FOOTER SECTION -->
+<footer class="wedding-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>V <span>&</span> K</h2>
+            <p>Vaishnavi & Kedar</p>
+            <span class="footer-date">28 DECEMBER 2026</span>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-message">
+            <h3>Two Hearts. One Beautiful Journey.</h3>
+            <p>
+                Together with our families, we invite you
+                to celebrate the beginning of our forever.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#events">Events</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#venue">Venue</a>
+            <a href="#rsvp">RSVP</a>
+        </div>
+
+        <div class="footer-social">
+            <a href="#" target="_blank" aria-label="Instagram">Instagram</a>
+            <a href="#" target="_blank" aria-label="Facebook">Facebook</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Made with ♡ for Vaishnavi & Kedar</p>
+        <p>© 2026 All Rights Reserved</p>
+    </div>
+
+</footer>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+    ↑
+</button>
+
+<!-- WEDDING MUSIC PLAYER -->
+
+<audio id="weddingMusic" loop preload="auto">
+    <source src="assets/wedding-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" class="music-toggle" aria-label="Play wedding music">
+    <span id="musicIcon">♫</span>
+    <span id="musicText">PLAY MUSIC</span>
+</button>
+
+</body>
+</html>
