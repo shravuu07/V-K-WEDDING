@@ -314,7 +314,7 @@ img {
     text-align: center;
 
     background:
-        url("assets/wedding-hero.jpeg")
+        url("wedding-hero.jpeg")
         center center / cover no-repeat;
 
     overflow: hidden;
@@ -634,7 +634,7 @@ img {
     text-align: center;
     background:
         linear-gradient(rgba(37,43,32,.89), rgba(37,43,32,.89)),
-        url("assets/wedding.jpeg") center/cover;
+        url("wedding.jpeg") center/cover;
     color: white;
     overflow: hidden;
 }
@@ -1169,7 +1169,7 @@ img {
     padding: 120px 20px;
     background:
         linear-gradient(rgba(36,42,32,.92), rgba(36,42,32,.92)),
-        url("assets/wedding-hero.jpeg") center/cover;
+        url("wedding-hero.jpeg") center/cover;
     color: white;
 }
 
